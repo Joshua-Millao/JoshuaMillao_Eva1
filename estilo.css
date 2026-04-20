@@ -1,0 +1,18 @@
+
+body{
+    background-color: darkslategray;
+    color: whitesmoke;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+#Imagen{
+    height: 600px;
+    width: 1900px;
+    background-size: 1500, 1000;
+    border-radius: 50x;
+    background-image: url("ciberseguridad-smart-city.jpg");
+}
+
+#texto{text-transform: lowercase;}
